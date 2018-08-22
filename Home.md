@@ -3,7 +3,7 @@ is [open source](https://github.com/ValveSoftware/Proton/blob/proton_3.7/LICENSE
 
 ## [Requirements](https://github.com/ValveSoftware/Proton/blob/proton_3.7/PREREQS.md)
 
-## [[Tips and Tricks|Tips]]
+## [[Tips and Tricks|Tips and Tricks]]
 
 
 ## Reporting success
